@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://autreches.github.io/sitemap.xml
+Sitemap: https://autreches.github.io/sitemapautreches.xml
