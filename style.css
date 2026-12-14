@@ -153,3 +153,13 @@ footer.site p.vis{margin:8px 0 0}footer.site p.vis img{display:block;border-radi
 @media(max-width:560px){.page.armoiries .bl{flex-direction:column;align-items:center}.page.armoiries .bl img{flex:none}}
 
 .btn[hidden]{display:none}
+
+/* lien Gazette dans l'en-tête */
+.gazette{display:flex;align-items:center;flex:none;border-radius:10px;transition:transform .15s}
+.gazette img{display:block;height:54px;width:auto;filter:drop-shadow(0 2px 3px rgba(15,23,42,.25))}
+.gazette:hover{transform:translateY(-2px) rotate(-2deg)}.gazette:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(max-width:520px){.gazette img{height:36px}.top .in{gap:10px}}
+/* lien Contact du pied de page */
+footer.site p.fcontact{margin:14px 0 0}
+footer.site p.fcontact a{display:inline-block;color:#fff;font-weight:700;font-size:1.2rem;text-decoration:underline;text-underline-offset:4px;padding:2px 0}
+footer.site p.fcontact a:hover{color:#fbbf24}
