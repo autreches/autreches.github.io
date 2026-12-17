@@ -163,3 +163,8 @@ footer.site p.vis{margin:8px 0 0}footer.site p.vis img{display:block;border-radi
 footer.site p.fcontact{margin:14px 0 0}
 footer.site p.fcontact a{display:inline-block;color:#fff;font-weight:700;font-size:1.2rem;text-decoration:underline;text-underline-offset:4px;padding:2px 0}
 footer.site p.fcontact a:hover{color:#fbbf24}
+
+/* sucrerie */
+.page figure.entete{width:min(300px,40%);margin:6px 28px 14px 0}.page figure.entete img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:var(--sh)}.page figure.entete figcaption{font-size:.88rem;line-height:1.4}
+.plans{list-style:none;margin:22px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;clear:both}.plans li{display:flex;flex-direction:column;gap:8px}.plans a{display:block;border-radius:12px;overflow:hidden;box-shadow:var(--sh);cursor:zoom-in;background:#fff}.plans img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;transition:transform .3s}.plans a:hover img{transform:scale(1.04)}.plans span{font-size:.92rem;color:var(--mut);line-height:1.4}.plans-note{font-size:.9rem;color:var(--mut)}
+@media(max-width:700px){.page figure.entete{float:none;width:70%;margin:16px auto}}
