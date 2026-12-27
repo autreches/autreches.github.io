@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autrêches — Anciens numéros de la gazette</title>
+<style>
+  body { font-family: Georgia, serif; margin: 2rem auto; max-width: 40rem; padding: 0 1rem; color: #222; }
+  h1 { font-size: 1.6rem; }
+  ul { line-height: 2; font-size: 1.1rem; }
+  a { color: #8b1e1e; }
+</style>
+</head>
+<body>
+<h1>Autrêches — Anciens numéros de la gazette</h1>
+<p>Choisissez un numéro pour le télécharger en PDF :</p>
+<ul id="liste"></ul>
+<p id="vide" hidden>Aucun numéro disponible pour le moment.</p>
+<script>
+  // Cherche les fichiers « Autrêches gazette numéro N.pdf » présents dans ce dossier
+  // et affiche un lien pour chacun. Rien à modifier quand un nouveau numéro est déposé.
+  (async () => {
+    const liste = document.getElementById('liste');
+    let trouves = 0;
+    for (let n = 1; n <= 200; n++) {
+      const nom = 'Autrêches gazette numéro ' + n + '.pdf';
+      try {
+        const reponse = await fetch(encodeURIComponent(nom), { method: 'HEAD' });
+        if (reponse.ok) {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = encodeURIComponent(nom);
+          a.textContent = 'Gazette numéro ' + n + ' (PDF)';
+          li.appendChild(a);
+          liste.appendChild(li);
+          trouves++;
+        }
+      } catch (e) { /* fichier absent, on continue */ }
+    }
+    if (!trouves) document.getElementById('vide').hidden = false;
+  })();
+</script>
+</body>
+</html>
